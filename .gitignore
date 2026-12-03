@@ -12,3 +12,8 @@
 /cold-admin/logs
 /cold-eureka/logs
 /cold-gateway/logs
+
+# 讲义与图片仅保留本地，不纳入版本控制
+/docs/*
+!/docs/index.html
+!/docs/.nojekyll
